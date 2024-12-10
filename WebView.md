@@ -14,6 +14,6 @@ WKWebView常用接口主要有两个：
 
 ## KVO添加加载进度条
 WKWebView中有个estimatedProgress属性，表示网页加载进度，我们可以通过KVO（KeyValueObserving)的方式，监听这个值.
-```oc
+```objective-c
 [self.webView addObserver:self keyPath:@"estimatedProgress" options:NSKVOOptionsNew context:nil];
 ```
