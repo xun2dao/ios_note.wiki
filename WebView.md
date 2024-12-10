@@ -8,3 +8,12 @@ WKWebView常用接口主要有两个：
 
 ## 控制WKWebView的加载过程
 我们可以通过WKNaviationDelegate，控制WebView的加载过程：
+1. PolicyNavigation : 是否允许加载网页内容
+2. didFinishNavigation: 结束加载
+3. didFailedNavigation: 加载失败，可以在这个函数中做些加载失败的后续操作
+
+## KVO添加加载进度条
+WKWebView中有个estimatedProgress属性，表示网页加载进度，我们可以通过KVO（KeyValueObserving)的方式，监听这个值.
+```oc
+[self.webView addObserver:self keyPath:@"estimatedProgress" options:NSKVOOptionsNew context:nil];
+```
