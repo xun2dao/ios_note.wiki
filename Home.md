@@ -6,3 +6,6 @@ Welcome to the ios_note wiki!
 [UILabel](https://github.com/xun2dao/ios_note/wiki/UILabel)
 
 [WebView](https://github.com/xun2dao/ios_note/wiki/WebView)
+
+[动画](https://github.com/xun2dao/ios_note/wiki/%E5%8A%A8%E7%94%BB)
+
