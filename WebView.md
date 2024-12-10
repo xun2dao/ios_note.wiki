@@ -17,3 +17,6 @@ WKWebView中有个estimatedProgress属性，表示网页加载进度，我们可
 ```objective-c
 [self.webView addObserver:self keyPath:@"estimatedProgress" options:NSKVOOptionsNew context:nil];
 ```
+
+ios中的web应用是基于ios自带的JSCore实现交互的，基于JSCore，实现了js调用native或者native调用js的方式。继而发展出跨平台和热修复等技术。
+<img width="327" alt="image" src="https://github.com/user-attachments/assets/390a2cd9-6027-45d9-82d6-d604d906b448">
